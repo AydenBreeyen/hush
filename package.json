@@ -1,0 +1,15 @@
+{
+  "name": "hush",
+  "version": "1.0.0",
+  "description": "Run shell commands and stream their output without common filler words.",
+  "bin": {
+    "hsh": "bin/hsh.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
